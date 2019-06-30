@@ -8,7 +8,10 @@ The supported compilers are
 * Intel C/C++
 * IBM C/C++
 
-Usage:
+
+***
+**Usage**
+***
 ```
 const {c_cpp_compile} = require(`${CONSTANTS.EXTDIR}/c_cpp_compiler.js`);
 ...
@@ -16,5 +19,6 @@ const {c_cpp_compile} = require(`${CONSTANTS.EXTDIR}/c_cpp_compiler.js`);
 c_cpp_compile([C or C++ File Paths As An Array], C/C++ compiler command, [Include Directories As An Array], Output Directory, Output Extension, True|False, True if Windows and False otherwise);
 ...
 ```
+***
 
 The output extension and windows flag can be skipped. If output extension is not specified then a ```.o``` extension is assumed. And by default the task assumes it is being run on a non-Windows platform.
