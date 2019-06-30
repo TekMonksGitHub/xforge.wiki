@@ -18,3 +18,5 @@ Some salient features
 XForge Build Scripts are pure Node.js code, parallel and asynchronous. 
 
 This implies the build script itself can be run in a debugger as well, helping maintain complicated build scripts for large projects.
+
+Basic installation instructions are on the [Getting Started](https://github.com/TekMonksGitHub/xforge/wiki/Getting-Started) page.
