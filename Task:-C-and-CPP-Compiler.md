@@ -22,5 +22,3 @@ c_cpp_compile([C or C++ File Paths As An Array], C/C++ compiler command, [Includ
 ***
 
 The output extension and windows flag can be skipped. If output extension is not specified then a ```.o``` extension is assumed. And by default, the task assumes it is being run on a non-Windows platform.
-
-Since most C/C++ compilers are capable of running the linker as a subprocess themselves, this task can also be used for linking.
