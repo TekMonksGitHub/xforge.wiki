@@ -1,0 +1,16 @@
+# XForge - Build Tool
+
+XForge is a build tool designed to be cross-platform and cross-language.
+
+Unlike Gulp (JS Specific), Grunt (JS Specific), Ant (Java Specific), Maven (Java Specific) etc. XForge is designed to be language neutral.
+
+Some salient features
+* Build tasks which run in parallel for fastest builds possible
+* Ability to decide the build pipeline, what should be serialized, what should not
+* Code versus Configuration - We agree this is better
+* Langauge Neutral - Support for all languages from Javascript, to Java, to Go to C/C++
+* Yes we said first-class support C/C++ compilation
+* Support for distributed and remote builds
+* Support for extensions for easy extensibility
+
+XForge Build Scripts are pure Node.js code, this implies, the build script itself can be run in a debugger as well, helping maintain complicated build scripts for large projects.
