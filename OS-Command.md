@@ -7,9 +7,11 @@ Errors are autodected and logged.
 ***
 **Usage**
 ***
+```
 const {os_cmd} = require(`${CONSTANTS.EXTDIR}/os_cmd.js`);
 ...
 ...
 os_cmd(the_command);
 ...
+```
 ***
