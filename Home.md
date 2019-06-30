@@ -13,4 +13,6 @@ Some salient features
 * Support for distributed and remote builds
 * Support for extensions for easy extensibility
 
-XForge Build Scripts are pure Node.js code, this implies, the build script itself can be run in a debugger as well, helping maintain complicated build scripts for large projects.
+XForge Build Scripts are pure Node.js code, parallel and asynchronous. 
+
+This implies the build script itself can be run in a debugger as well, helping maintain complicated build scripts for large projects.
