@@ -1,4 +1,4 @@
-# XForge - Build Tool
+# XForge - The Universal Build Tool
 
 XForge is a build tool designed to be cross-platform and cross-language.
 
