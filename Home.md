@@ -11,11 +11,11 @@ Some salient features
 * Ability to control the parallelization of the build pipeline, what should be serialized, what should not.
 * Code versus Configuration - the opposite of make.
 * Langauge Neutral - Support for all languages from Javascript, to Java, to Go to C/C++.
-* Yes we said first-class support for C/C++, and other compiled languages like Go and Rust.
+* Yes, first-class support for C/C++, and other compiled languages like Go and Rust.
 * Support for distributed and remote builds.
 * Support for continuous builds.
 * Supports extensions, for easy extensibility.
-* Upcoming support for integrated cloud deployments.
+* Support for integrated cloud deployments.
 
 XForge Build Scripts are pure Node.js code, parallel and asynchronous. 
 
