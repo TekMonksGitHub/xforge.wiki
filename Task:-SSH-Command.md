@@ -15,7 +15,7 @@ The supported remote hosts are
 const {ssh_cmd} = require(`${CONSTANTS.EXTDIR}/ssh_cmd.js`);
 ...
 ...
-ssh_cmd(host, user, password, hostkey, scriptPath, [...arguments].slice(4), true)
+{exitCode, stdout, stderr} = await ssh_cmd(host, user, password, hostkey, scriptPath, [...arguments].slice(4), true)
 ...
 ...
 ```
@@ -26,6 +26,8 @@ The `scriptPath` is the shell script to run remotely. Typically any command can 
 Additional arguments can be sent to the script, using `[...arguments].slice(4)` which can then pass additional arguments sent to XForge's command line to the remote script directly. 
 
 See the file `samples/remoteCmd.xf.js` for a working sample.
+
+The command will return remote shell scripts exit code (must be 0 for success) and stdout and stderr streams collected. If the last parameter is `true` then XForge will prints the remote streams as they happen, if it is `false` it will not. Regardless XForge will return the collected output at the end of this command.
 
 Usage for the sample
 ```
