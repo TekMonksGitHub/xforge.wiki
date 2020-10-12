@@ -1,4 +1,4 @@
-# XForge - The Universal Build Tool
+# XForge - The Universal DevOps Tool
 
 ![](https://raw.githubusercontent.com/TekMonksGitHub/xforge/master/misc/XForge.jpg)
 
